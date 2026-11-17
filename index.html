@@ -1,793 +1,173 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <head>
-    <meta charset="UTF-8">
-
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-REENLCHHT8"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-      gtag('config', 'G-REENLCHHT8');
-    </script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lilian Kidston | Fractional Marketing Leader</title>
+<meta name="description" content="Fractional marketing leadership for founders, CEOs and PE operating partners. I fix the story a company tells the market, then build the system that makes it last.">
+<meta property="og:title" content="Lilian Kidston | A narrative built to be retold.">
+<meta property="og:description" content="I fix the story a company tells the market, then build the system that makes it last.">
+<meta property="og:image" content="https://liliankidston.com/og-image.png">
+<meta property="og:url" content="https://liliankidston.com">
 <link rel="icon" type="image/x-icon" href="/favicon.ico">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Lilian Kidston | VP Marketing</title>
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Lilian Kidston | VP Marketing</title>
-    <meta name="description" content="I build both the narrative and the number. VP Marketing leader combining Fortune 500 brand strategy with hands-on demand gen leadership.">
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
-    <style>
-        :root {
-            --color-bg: #FFFFFF;
-            --color-bg-alt: #F5F5F3;
-            --color-text: #111111;
-            --color-text-secondary: #555555;
-            --color-text-tertiary: #888888;
-            --color-border: #E0E0E0;
-            --color-border-light: #EEEEEE;
-            --color-black: #111111;
-            --color-white: #FFFFFF;
-            --font-display: 'Playfair Display', Georgia, serif;
-            --font-body: 'Inter', -apple-system, sans-serif;
-        }
-
-        * { margin: 0; padding: 0; box-sizing: border-box; }
-        html { scroll-behavior: smooth; }
-        body {
-            font-family: var(--font-body);
-            background: var(--color-bg);
-            color: var(--color-text);
-            line-height: 1.7;
-            font-size: 16px;
-            font-weight: 400;
-            -webkit-font-smoothing: antialiased;
-        }
-
-        /* === NAV === */
-        nav {
-            position: fixed; top: 0; width: 100%; z-index: 100;
-            background: rgba(255,255,255,0.96);
-            backdrop-filter: blur(16px);
-            border-bottom: 1px solid var(--color-border-light);
-            transition: border-color 0.3s ease;
-        }
-        nav.scrolled { border-bottom-color: var(--color-border); }
-        .nav-inner {
-            max-width: 1200px; margin: 0 auto;
-            padding: 20px 48px;
-            display: flex; justify-content: space-between; align-items: center;
-        }
-        .nav-name {
-            font-family: var(--font-display);
-            font-size: 20px; font-weight: 500;
-            color: var(--color-text); text-decoration: none;
-            letter-spacing: -0.01em;
-        }
-        .nav-links { display: flex; gap: 36px; list-style: none; }
-        .nav-links a {
-            font-family: var(--font-body);
-            font-size: 13px; font-weight: 400;
-            color: var(--color-text-secondary);
-            text-decoration: none;
-            letter-spacing: 0.08em;
-            text-transform: uppercase;
-            transition: color 0.2s;
-        }
-        .nav-links a:hover { color: var(--color-text); }
-
-        /* === HERO === */
-        .hero {
-            min-height: 100vh;
-            display: flex; align-items: center; justify-content: center;
-            padding: 160px 48px 120px;
-            
-        }
-        .hero-content { max-width: 780px; text-align: center; }
-        .hero-eyebrow {
-            font-family: var(--font-body);
-            font-size: 12px; font-weight: 500;
-            letter-spacing: 0.2em; text-transform: uppercase;
-            color: var(--color-text-tertiary);
-            margin-bottom: 36px;
-            opacity: 0; animation: fadeUp 0.7s ease 0.1s forwards;
-        }
-        .hero-headline {
-            font-family: var(--font-display);
-            font-size: clamp(40px, 5.5vw, 68px);
-            line-height: 1.1;
-            color: var(--color-text);
-            letter-spacing: -0.02em;
-            font-weight: 400;
-            margin-bottom: 32px;
-            opacity: 0; animation: fadeUp 0.7s ease 0.25s forwards;
-        }
-        .hero-headline em {
-            font-style: italic;
-        }
-        .hero-sub {
-            font-size: 17px; line-height: 1.8;
-            color: var(--color-text-secondary);
-            max-width: 560px; margin: 0 auto 52px;
-            font-weight: 300;
-            opacity: 0; animation: fadeUp 0.7s ease 0.4s forwards;
-        }
-        .hero-cta {
-            display: flex; gap: 16px;
-            justify-content: center; flex-wrap: wrap;
-            opacity: 0; animation: fadeUp 0.7s ease 0.55s forwards;
-        }
-
-        /* === BUTTONS === */
-        .btn {
-            display: inline-flex; align-items: center; gap: 8px;
-            padding: 14px 36px;
-            font-family: var(--font-body);
-            font-size: 12px; font-weight: 500;
-            letter-spacing: 0.12em; text-transform: uppercase;
-            text-decoration: none; border-radius: 0;
-            transition: all 0.25s ease; cursor: pointer; border: none;
-        }
-        .btn-primary {
-            background: var(--color-black); color: var(--color-white);
-        }
-        .btn-primary:hover {
-            background: #333;
-        }
-        .btn-outline {
-            background: transparent;
-            color: var(--color-text);
-            border: 1px solid var(--color-text);
-        }
-        .btn-outline:hover {
-            background: var(--color-text);
-            color: var(--color-white);
-        }
-
-        /* === HERO STATS === */
-        .hero-stats-header {
-            margin-top: 64px;
-            text-align: center;
-        }
-        .hero-stats-label {
-            font-size: 11px;
-            font-weight: 500;
-            letter-spacing: 0.2em;
-            text-transform: uppercase;
-            color: var(--color-text-tertiary);
-            margin-bottom: 24px;
-        }
-        .hero-stats {
-            display: grid;
-            grid-template-columns: repeat(4, 1fr);
-            gap: 0;
-            max-width: 960px;
-            margin-left: auto;
-            margin-right: auto;
-            border-top: 1px solid var(--color-border-light);
-        }
-        .hero-stat-card {
-            padding: 28px 24px;
-            border-left: 1px solid var(--color-border-light);
-            display: flex;
-            flex-direction: column;
-        }
-        .hero-stat-card:first-child { border-left: none; }
-        .hero-stat-title {
-            font-family: var(--font-display);
-            font-size: 18px;
-            font-weight: 400;
-            color: var(--color-text);
-            line-height: 1.3;
-            letter-spacing: -0.01em;
-            margin-bottom: 10px;
-            min-height: 48px;
-        }
-        .hero-stat-desc {
-            font-size: 12px;
-            font-weight: 300;
-            color: var(--color-text-tertiary);
-            line-height: 1.5;
-        }
-
-        /* === HIGHLIGHTS === */
-        .highlights {
-            padding: 100px 48px;
-            border-bottom: 1px solid var(--color-border);
-            
-        }
-        .highlights-inner { max-width: 1200px; margin: 0 auto; }
-        .section-label {
-            font-family: var(--font-body);
-            font-size: 11px; font-weight: 500;
-            letter-spacing: 0.2em; text-transform: uppercase;
-            color: var(--color-text-tertiary);
-            margin-bottom: 16px;
-        }
-        .section-title {
-            font-family: var(--font-display);
-            font-size: clamp(28px, 3.2vw, 42px);
-            line-height: 1.2;
-            margin-bottom: 64px;
-            letter-spacing: -0.02em;
-            font-weight: 400;
-        }
-        .highlights-grid {
-            display: grid;
-            grid-template-columns: repeat(4, 1fr);
-            gap: 0;
-        }
-        .highlight-card {
-            padding: 40px 32px;
-            border-left: 1px solid var(--color-border-light);
-            transition: background 0.3s ease;
-        }
-        .highlight-card:first-child { border-left: none; }
-        .highlight-card:hover { background: var(--color-bg-alt); }
-        .highlight-number {
-            font-family: var(--font-display);
-            font-size: 42px; font-weight: 400;
-            color: var(--color-text);
-            margin-bottom: 12px;
-            line-height: 1;
-            letter-spacing: -0.02em;
-        }
-        .highlight-label {
-            font-size: 14px; font-weight: 500;
-            color: var(--color-text);
-            margin-bottom: 8px;
-        }
-        .highlight-context {
-            font-size: 13px; font-weight: 300;
-            color: var(--color-text-secondary);
-            line-height: 1.6;
-        }
-
-        /* === EXPERIENCE === */
-        .experience {
-            padding: 100px 48px;
-            border-bottom: 1px solid var(--color-border);
-            
-        }
-        .experience-inner { max-width: 1200px; margin: 0 auto; }
-        .timeline { margin-top: 64px; }
-        .timeline-item {
-            display: grid;
-            grid-template-columns: 200px 1fr;
-            gap: 48px;
-            padding: 48px 0;
-            border-top: 1px solid var(--color-border-light);
-        }
-        .timeline-item:first-child { border-top: none; padding-top: 0; }
-        .timeline-date {
-            font-size: 13px; font-weight: 400;            letter-spacing: 0.04em;
-            color: var(--color-text-tertiary);
-            padding-top: 4px;
-        }
-        .timeline-role {
-            font-family: var(--font-display);
-            font-size: 26px; font-weight: 400;
-            margin-bottom: 6px;
-            letter-spacing: -0.01em;
-            line-height: 1.25;
-        }
-        .timeline-company {
-            font-size: 14px;
-            color: var(--color-text-secondary);
-            font-weight: 400;
-            margin-bottom: 20px;
-            letter-spacing: 0.02em;
-        }
-        .timeline-desc {
-            font-size: 15px;
-            color: var(--color-text-secondary);
-            line-height: 1.75;
-            max-width: 640px;
-            font-weight: 300;
-        }
-        .timeline-tags {
-            display: flex; flex-wrap: wrap;
-            gap: 8px; margin-top: 20px;
-        }
-        .tag {
-            font-size: 11px; font-weight: 500;
-            padding: 6px 16px;
-            border: 1px solid var(--color-border);
-            color: var(--color-text-secondary);
-            letter-spacing: 0.04em;
-        }
-
-        /* === STRATEGIC WORK / CASE STUDIES === */
-        .case-studies {
-            padding: 100px 48px;
-            border-bottom: 1px solid var(--color-border);
-            
-        }
-        .case-studies-inner {
-            max-width: 1200px;
-            margin: 0 auto;
-        }
-        .case-studies-header {
-            margin-bottom: 64px;
-        }
-        .case-study-card {
-            border: 1px solid var(--color-border);
-            padding: 48px;
-            margin-bottom: 24px;
-        }
-        .case-study-card:last-child {
-            margin-bottom: 0;
-        }
-        .case-study-context {
-            font-size: 11px;
-            font-weight: 500;
-            letter-spacing: 0.16em;
-            text-transform: uppercase;
-            color: var(--color-text-tertiary);
-            margin-bottom: 20px;
-        }
-        .case-study-title {
-            font-family: var(--font-display);
-            font-size: 28px;
-            font-weight: 400;
-            line-height: 1.25;
-            letter-spacing: -0.01em;
-            margin-bottom: 32px;
-        }
-        .case-study-blocks {
-            display: flex;
-            flex-direction: column;
-            gap: 28px;
-        }
-        .case-study-block-label {
-            font-size: 11px;
-            font-weight: 500;
-            letter-spacing: 0.16em;
-            text-transform: uppercase;
-            color: var(--color-text-tertiary);
-            margin-bottom: 10px;
-        }
-        .case-study-block-text {
-            font-size: 15px;
-            color: var(--color-text-secondary);
-            line-height: 1.85;
-            font-weight: 300;
-        }
-        .case-study-tags {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 8px;
-            margin-top: 28px;
-        }
-
-        /* === COVERAGE === */
-        .coverage {
-            padding: 100px 48px;
-            border-bottom: 1px solid var(--color-border);
-            background: var(--color-bg-alt);
-            
-        }
-        .coverage-inner { max-width: 1200px; margin: 0 auto; }
-        .articles-grid {
-            display: grid;
-            grid-template-columns: repeat(2, 1fr);
-            gap: 0;
-            margin-top: 64px;
-            border: 1px solid var(--color-border);
-        }
-        .article-card {
-            padding: 40px 36px;
-            border-right: 1px solid var(--color-border);
-            
-            text-decoration: none; color: inherit;
-            transition: background 0.3s ease;
-            display: flex; flex-direction: column;
-            background: var(--color-white);
-        }
-        .article-card:nth-child(2n) { border-right: none; }
-        .article-card:nth-child(n+3) { border-bottom: none; }
-        .article-card:hover { background: var(--color-bg-alt); }
-        .article-source {
-            font-size: 11px; font-weight: 500;
-            letter-spacing: 0.16em; text-transform: uppercase;
-            color: var(--color-text-tertiary);
-            margin-bottom: 16px;
-        }
-        .article-title {
-            font-family: var(--font-display);
-            font-size: 22px; font-weight: 400;
-            line-height: 1.3;
-            margin-bottom: 14px;
-            letter-spacing: -0.01em;
-        }
-        .article-excerpt {
-            font-size: 14px; font-weight: 300;
-            color: var(--color-text-secondary);
-            line-height: 1.65;
-            flex-grow: 1;
-        }
-        .article-link {
-            margin-top: 24px;
-            font-size: 12px; font-weight: 500;
-            color: var(--color-text);
-            letter-spacing: 0.08em;
-            text-transform: uppercase;
-        }
-
-        /* === CONTACT === */
-        .contact {
-            padding: 120px 48px;
-            text-align: center;
-            
-        }
-        .contact-inner { max-width: 560px; margin: 0 auto; }
-        .contact-headline {
-            font-family: var(--font-display);
-            font-size: clamp(28px, 3.2vw, 42px);
-            margin-bottom: 24px;
-            letter-spacing: -0.02em;
-            font-weight: 400;
-        }
-        .contact-text {
-            font-size: 16px;
-            color: var(--color-text-secondary);
-            font-weight: 300;
-            margin-bottom: 48px;
-            line-height: 1.8;
-        }
-        .contact-links {
-            display: flex;
-            justify-content: center;
-            gap: 40px; flex-wrap: wrap;
-        }
-        .contact-link {
-            display: inline-flex; align-items: center; gap: 10px;
-            font-size: 14px; font-weight: 400;
-            color: var(--color-text);
-            text-decoration: none;
-            padding-bottom: 2px;
-            border-bottom: 1px solid transparent;
-            transition: border-color 0.2s;
-        }
-        .contact-link:hover { border-bottom-color: var(--color-text); }
-
-        /* === FOOTER === */
-        footer {
-            padding: 36px 48px;
-            text-align: center;
-        }
-        footer p {
-            font-size: 12px; font-weight: 400;
-            color: var(--color-text-tertiary);
-            letter-spacing: 0.04em;
-        }
-
-        /* === ANIMATIONS === */
-        @keyframes fadeUp {
-            from { opacity: 0; transform: translateY(20px); }
-            to { opacity: 1; transform: translateY(0); }
-        }
-        .reveal {
-            opacity: 0; transform: translateY(20px);
-            transition: opacity 0.6s ease, transform 0.6s ease;
-        }
-        .reveal.visible { opacity: 1; transform: translateY(0); }
-
-        /* === MOBILE === */
-        .mobile-menu-btn {
-            display: none; background: none; border: none;
-            cursor: pointer; padding: 8px;
-        }
-        .mobile-menu-btn span {
-            display: block; width: 22px; height: 1.5px;
-            background: var(--color-text); margin: 5px 0;
-            transition: all 0.3s;
-        }
-
-        @media (max-width: 900px) {
-            .highlights-grid { grid-template-columns: repeat(2, 1fr); }
-            .highlight-card { border-bottom: 1px solid var(--color-border-light); }
-            .highlight-card:nth-child(2n) { border-left: none; }
-            .timeline-item { grid-template-columns: 1fr; gap: 8px; }
-        }
-
-        @media (max-width: 768px) {
-            .nav-inner { padding: 18px 24px; }
-            .mobile-menu-btn { display: block; }
-            .nav-links {
-                display: none; position: absolute;
-                top: 100%; left: 0; right: 0;
-                background: var(--color-bg);
-                flex-direction: column; padding: 32px 24px;
-                gap: 24px;
-                
-            }
-            .nav-links.open { display: flex; }
-            .hero { padding: 120px 24px 80px; min-height: auto; }
-            .hero-stats { grid-template-columns: 1fr 1fr; }
-            .hero-stat-card { padding: 20px 16px; border-bottom: 1px solid var(--color-border-light); }
-            .hero-stat-card:nth-child(2n) { border-left: none; }
-            .highlights, .experience, .coverage, .contact { padding: 72px 24px; }
-            .case-studies { padding: 72px 24px; }
-            .case-study-title { font-size: 24px; }
-            .highlights-grid { grid-template-columns: 1fr; }
-            .highlight-card { border-left: none; border-bottom: 1px solid var(--color-border-light); padding: 28px 0; }
-            .highlight-card:last-child { border-bottom: none; }
-            .timeline-item { padding: 36px 0; }
-            .articles-grid { grid-template-columns: 1fr; }
-            .article-card { border-right: none; border-bottom: 1px solid var(--color-border); }
-            .article-card:last-child { border-bottom: none; }
-            .contact-links { flex-direction: column; align-items: center; gap: 20px; }
-            footer { padding: 28px 24px; }
-        }
-
-        @media (max-width: 480px) {
-            .hero-cta { flex-direction: column; align-items: center; }
-            .btn { width: 100%; justify-content: center; }
-        }
-    </style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css">
 </head>
 <body>
-    <nav id="nav">
-        <div class="nav-inner">
-            <a href="#" class="nav-name">Lilian Kidston</a>
-            <button class="mobile-menu-btn" onclick="document.querySelector('.nav-links').classList.toggle('open')" aria-label="Menu">
-                <span></span><span></span><span></span>
-            </button>
-            <ul class="nav-links">
-                <li><a href="#experience">Experience</a></li>
-                <li><a href="#strategic-work">Strategic Work</a></li>
-                <li><a href="#coverage">Coverage</a></li>
-                <li><a href="#contact">About</a></li>
-            </ul>
-        </div>
-    </nav>
 
-    <section class="hero">
-        <div class="hero-content">
-            <h1 class="hero-headline">Where <em>narrative</em><br>meets <em>number.</em></h1>
-            <p class="hero-sub">A marketing leader who builds both. Fortune 500 brand strategy meets hands-on demand gen leadership, building the teams and systems that transform marketing into a boardroom-level function.</p>
-            <div class="hero-cta">
-                <a href="https://www.linkedin.com/in/lilianmkidston" class="btn btn-primary" target="_blank" rel="noopener">
-                    <svg width="15" height="15" fill="currentColor" viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
-                    LinkedIn
-                </a>
-            </div>
-            <div class="hero-stats-header" style="opacity: 0; animation: fadeUp 0.7s ease 0.65s forwards;">
-                <p class="hero-stats-label">At a Glance</p>
-            </div>
-            <div class="hero-stats" style="opacity: 0; animation: fadeUp 0.7s ease 0.7s forwards;">
-                <div class="hero-stat-card">
-                    <div class="hero-stat-title">4 M&amp;A Marketing Integrations</div>
-                    <div class="hero-stat-desc">Led marketing integration across acquisitions at Mimecast and through Interpublic Group's acquisition of Genuine Interactive</div>
-                </div>
-                <div class="hero-stat-card">
-                    <div class="hero-stat-title">Disorganized to Unified</div>
-                    <div class="hero-stat-desc">Consolidated dispersed customer marketing efforts into a dedicated function with unified strategy, generating measurable pipeline and ARR in year one</div>
-                </div>
-                <div class="hero-stat-card">
-                    <div class="hero-stat-title">$5M+ Revenue in 13 Months</div>
-                    <div class="hero-stat-desc">Founded Fortune 500 CEO advisory practice at Weber Shandwick</div>
-                </div>
-                <div class="hero-stat-card">
-                    <div class="hero-stat-title">15-Person Global Team</div>
-                    <div class="hero-stat-desc">Built and led teams across AMER, EMEA, and APAC spanning four functions</div>
-                </div>
-            </div>
-        </div>
-    </section>
+<nav class="nav">
+  <div class="wrap">
+    <a class="name" href="/">Lilian Kidston</a>
+    <ul>
+      <li class="hide-sm"><a href="#approach">Approach</a></li>
+      <li class="hide-sm"><a href="#proof">Proof</a></li>
+      <li class="hide-sm"><a href="/experience">Experience</a></li>
+      <li><a class="btn" href="#contact">Let's talk</a></li>
+    </ul>
+  </div>
+</nav>
 
-    <section class="experience" id="experience">
-        <div class="experience-inner">
-            <p class="section-label reveal">Experience</p>
-            <h2 class="section-title reveal">From brand strategy to pipeline performance.</h2>
-            <div class="timeline">
-                <div class="timeline-item reveal">
-                    <div class="timeline-date">2023 &ndash; 2025</div>
-                    <div>
-                        <h3 class="timeline-role">VP, Marketing, Strategy &amp; Planning</h3>
-                        <div class="timeline-company">Mimecast</div>
-                        <p class="timeline-desc">Transformed marketing from a support function into the company's dominant pipeline engine, building a 15-person global team and the infrastructure to prove it.</p>
-                    </div>
-                </div>
-                <div class="timeline-item reveal">
-                    <div class="timeline-date">2021 &ndash; 2023</div>
-                    <div>
-                        <h3 class="timeline-role">Brand &amp; Corporate Communications Strategist</h3>
-                        <div class="timeline-company">Independent Consultant</div>
-                        <p class="timeline-desc">Built narrative frameworks and PR practices for companies like Netflix, Norbella, and Quirk Creative. The Netflix framework is still in use today.</p>
-                    </div>
-                </div>
-                <div class="timeline-item reveal">
-                    <div class="timeline-date">2021</div>
-                    <div>
-                        <h3 class="timeline-role">Director of Corporate Communications</h3>
-                        <div class="timeline-company">Berkshire Grey</div>
-                        <p class="timeline-desc">Took the company from private to NASDAQ-listed, owning the full communications strategy through IPO.</p>
-                    </div>
-                </div>
-                <div class="timeline-item reveal">
-                    <div class="timeline-date">2018 &ndash; 2020</div>
-                    <div>
-                        <h3 class="timeline-role">Director, Corporate Narrative &amp; Executive Platform</h3>
-                        <div class="timeline-company">Weber Shandwick</div>
-                        <p class="timeline-desc">Built a practice that didn't exist and made it profitable in 13 months, advising Fortune 500 C-suites across Anheuser-Busch, Delta, Manulife, and Novartis.</p>
-                    </div>
-                </div>
-                <div class="timeline-item reveal">
-                    <div class="timeline-date">2009 &ndash; 2018</div>
-                    <div>
-                        <h3 class="timeline-role">Agency Leadership</h3>
-                        <div class="timeline-company">Matter Communications &bull; Shift Communications &bull; Genuine &bull; Teak Media</div>
-                        <p class="timeline-desc">Nine years across four agencies, from account coordinator to account manager. Secured national media placements for clients like CVS Pharmacy, built a marketing function through an IPG acquisition, and learned the craft from the ground up.</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
+<header class="hero">
+  <div class="wrap">
+    <h1>A narrative built to be retold.</h1>
+    <p class="sub">I find where your story breaks between marketing and sales, then put the team and rhythm in place to keep it working.</p>
+    <p class="for">Fractional marketing leadership for founders, CEOs and PE operating partners.</p>
+    <div class="actions">
+      <a class="btn" href="mailto:letstalk@liliankidston.com?subject=Let's%20talk">Book a call</a>
+      <a class="link" href="#approach">How it runs</a>
+    </div>
+  </div>
+</header>
 
-    <!-- === STRATEGIC WORK === -->
-    <section class="case-studies" id="strategic-work">
-        <div class="case-studies-inner">
-            <div class="case-studies-header">
-                <p class="section-label reveal">Strategic Work</p>
-                <h2 class="section-title reveal">Strategy in practice.</h2>
-            </div>
+<section class="band">
+  <div class="wrap narrow">
+    <p class="eyebrow">The problem</p>
+    <h2>The business changed. <em>The story didn't.</em></h2>
+    <p class="lede">For founders, the company outgrew the story in your head. You can explain the product to someone who already gets it. Investors, buyers and new sellers are a different room, and each of them walks out with a different version.</p>
+    <p class="lede">For operating partners, an acquisition left the old story behind. Two teams are now selling one company two ways.</p>
+    <p class="lede">Put three companies in the same category side by side and swap the logos. Most of the time nobody can tell them apart. Pipeline is where it shows up first. Deals stall and nobody can say why.</p>
+  </div>
+</section>
 
-            <div class="case-study-card reveal">
-                <div class="case-study-context">Category Creation</div>
-                <h3 class="case-study-title">Building the Maturity Model for a New Category</h3>
-                <div class="case-study-blocks">
-                    <div class="case-study-block">
-                        <div class="case-study-block-label">The Problem</div>
-                        <p class="case-study-block-text">The company was repositioning from a known product category into a new one that didn't yet exist in buyers' minds. Without a shared vocabulary for maturity, sales teams had no way to anchor conversations beyond product features.</p>
-                    </div>
-                    <div class="case-study-block">
-                        <div class="case-study-block-label">The Approach</div>
-                        <p class="case-study-block-text">Designed a maturity model spanning four domains: culture, technology, compliance, and outcomes, with five maturity levels. Structured it as a self-assessment framework so buyers could identify gaps and prioritize investments. Briefed an industry analyst for external validation.</p>
-                    </div>
-                    <div class="case-study-block">
-                        <div class="case-study-block-label">The Outcome</div>
-                        <p class="case-study-block-text">The model gave sales a tool to move conversations from product features to strategic readiness. Buyer meetings shifted from "what does your product do" to "where are we on the maturity curve." An industry analyst validated the framework, and it was prepared for launch at the company's annual user conference.</p>
-                    </div>
-                </div>
-                <div class="case-study-tags">
-                    <span class="tag">Category Creation</span>
-                    <span class="tag">Product Marketing</span>
-                    <span class="tag">Analyst Relations</span>
-                    <span class="tag">Sales Enablement</span>
-                </div>
-            </div>
+<section id="approach">
+  <div class="wrap">
+    <p class="eyebrow">How it runs</p>
+    <h2>I take the seat for six months.</h2>
+    <p class="lede narrow">I come in as your marketing leader. I find the break, fix the story and build the rhythm that keeps sales and marketing telling it the same way. Then I help you hire the person who takes it over.</p>
+    <ol class="rows">
+      <li>
+        <span class="num">I.</span>
+        <span class="when">Month one.<br>Find the break.</span>
+        <div class="what"><p>I talk to your buyers, your sellers and your leadership team, and I read your pipeline data against your messaging. Cipher, the diagnostic I built, scores each stage of the buying process so we know where the story stops landing and what to fix first.</p></div>
+      </li>
+      <li>
+        <span class="num">II.</span>
+        <span class="when">Months two and three.<br>Fix the story.</span>
+        <div class="what"><p>We rebuild the narrative so someone outside your field sees the value fast. Then I put the operating rhythm in place: owners, dates and a weekly pipeline call between marketing and sales leadership.</p></div>
+      </li>
+      <li>
+        <span class="num">III.</span>
+        <span class="when">Months four to six.<br>Run it and hand it off.</span>
+        <div class="what"><p>I run the function, measure what moved and adjust. I help you hire the full-time leader and hand over a team that already knows how to tell the story.</p></div>
+      </li>
+    </ol>
+    <p class="note">Three months is doable. It covers finding the break and fixing the story, and it ends with a handoff plan in place of a running function.</p>
+  </div>
+</section>
 
-            <div class="case-study-card reveal">
-                <div class="case-study-context">Customer Marketing &middot; Organizational Redesign</div>
-                <h3 class="case-study-title">Proving That Marketing Drives Retention</h3>
-                <div class="case-study-blocks">
-                    <div class="case-study-block">
-                        <div class="case-study-block-label">The Problem</div>
-                        <p class="case-study-block-text">Customer marketing was fragmented: dispersed across field and hybrid roles, triggered only at renewal, with no unified strategy or measurement. The company had no data on whether marketing touchpoints influenced retention. Churn rates were rising.</p>
-                    </div>
-                    <div class="case-study-block">
-                        <div class="case-study-block-label">The Approach</div>
-                        <p class="case-study-block-text">Consolidated dispersed roles into a dedicated function. Replaced renewal-only outreach with continuous lifecycle touchpoints and built the measurement infrastructure to track engagement against retention outcomes.</p>
-                    </div>
-                    <div class="case-study-block">
-                        <div class="case-study-block-label">The Outcome</div>
-                        <p class="case-study-block-text">Generated meaningful pipeline and new ARR in year one from a function that previously didn't exist as a unified team. Identified the first-ever correlation between marketing engagement and retention risk: customers who engaged with marketing churned at measurably lower rates. That gave leadership a data-backed case for increased retention investment even as company-wide churn was rising.</p>
-                    </div>
-                </div>
-                <div class="case-study-tags">
-                    <span class="tag">Customer Marketing</span>
-                    <span class="tag">Retention</span>
-                    <span class="tag">Pipeline Generation</span>
-                    <span class="tag">Data-Driven</span>
-                </div>
-            </div>
+<section>
+  <div class="wrap">
+    <p class="eyebrow">Defined projects</p>
+    <h2>Or start with one piece.</h2>
+    <p class="lede narrow">Some companies need a specific problem solved before they need a marketing leader. These run as a project or a monthly retainer.</p>
+    <ul class="rows compact">
+      <li><span class="when">Narrative and positioning</span><div class="what"><p>How your competitive set talks, the white space it leaves open, and a core narrative your team can repeat. Includes the founder's story: why this person should lead this space.</p></div></li>
+      <li><span class="when">Investor story</span><div class="what"><p>The deck's story and structure, rebuilt so an investor outside your field understands the value in the first few slides. Most recently for Alleviate, a soft-tissue recovery company moving out of DTC and into the clinical channel.</p></div></li>
+      <li><span class="when">Brand and messaging</span><div class="what"><p>A messaging guide and brand guidelines, with website copy built on the same narrative.</p></div></li>
+      <li><span class="when">Product marketing</span><div class="what"><p>ICP definition, market sizing, the gaps your product fills and launch messaging.</p></div></li>
+      <li><span class="when">Executive visibility</span><div class="what"><p>A bench of spokespeople so the story doesn't rest on one founder. Media relations, and media training with reporter research and mock interviews before a big interview.</p></div></li>
+    </ul>
+  </div>
+</section>
 
-            <div class="case-study-card reveal">
-                <div class="case-study-context">Competitive Intelligence &middot; Team Transformation</div>
-                <h3 class="case-study-title">From Sales Support to Strategic Function</h3>
-                <div class="case-study-blocks">
-                    <div class="case-study-block">
-                        <div class="case-study-block-label">The Problem</div>
-                        <p class="case-study-block-text">The CI team was underutilized. They had deep market insight, but their days went to one-off sales requests: battle cards, solution sheets, feature comparisons. A team capable of shaping how the company competed was stuck reacting to how it sold.</p>
-                    </div>
-                    <div class="case-study-block">
-                        <div class="case-study-block-label">The Approach</div>
-                        <p class="case-study-block-text">Started with the structural fix: scalable frameworks for the repetitive requests so the team wasn't buried in them. Then the harder work: helping them see that their value wasn't in saying yes to every ask, but in the market insight only they could provide. Once that clicked, the team started operating differently on their own.</p>
-                    </div>
-                    <div class="case-study-block">
-                        <div class="case-study-block-label">The Outcome</div>
-                        <p class="case-study-block-text">Leader recognition in the core category. Strong Performer in an adjacent emerging one. The frameworks stuck, the mindset shift held, and a function that only served sales became a strategic input across the business.</p>
-                    </div>
-                </div>
-                <div class="case-study-tags">
-                    <span class="tag">Competitive Intelligence</span>
-                    <span class="tag">Analyst Relations</span>
-                    <span class="tag">Sales Enablement</span>
-                    <span class="tag">Product Marketing</span>
-                </div>
-            </div>
-        </div>
-    </section>
+<section id="proof">
+  <div class="wrap">
+    <p class="eyebrow">Proof</p>
+    <h2>What it looks like in practice.</h2>
 
-    <section class="coverage" id="coverage">
-        <div class="coverage-inner">
-            <p class="section-label reveal">Featured Coverage</p>
-            <h2 class="section-title reveal">Work in the press.</h2>
-            <div class="articles-grid">
-                <a href="https://www.wsj.com/articles/warehouse-robotics-provider-berkshire-grey-to-go-public-through-spac-deal-11614164400" class="article-card reveal" target="_blank" rel="noopener">
-                    <div class="article-source">Wall Street Journal</div>
-                    <h3 class="article-title">Warehouse Robotics Provider Berkshire Grey to Go Public Through SPAC Deal</h3>
-                    <p class="article-excerpt">Coverage of Berkshire Grey's announcement to go public via SPAC merger with Revolution Acceleration Acquisition Corp, valuing the company at up to $2.7 billion.</p>
-                    <div class="article-link">Read article &rarr;</div>
-                </a>
-                <a href="https://www.forbes.com/sites/amyfeldman/2021/07/22/shares-of-warehouse-robotics-firm-berkshire-grey-rise-in-nasdaq-debut-tom-wagner-robots-automation/" class="article-card reveal" target="_blank" rel="noopener">
-                    <div class="article-source">Forbes</div>
-                    <h3 class="article-title">Shares of Warehouse Robotics Firm Berkshire Grey Rise in NASDAQ Debut</h3>
-                    <p class="article-excerpt">Forbes coverage of Berkshire Grey's first day trading on NASDAQ under ticker BGRY, marking the company's public market debut.</p>
-                    <div class="article-link">Read article &rarr;</div>
-                </a>
-                <a href="https://apnews.com/finance-general-news-national-national-c26a216c2e9b457a8ed75af35563d456" class="article-card reveal" target="_blank" rel="noopener">
-                    <div class="article-source">Associated Press</div>
-                    <h3 class="article-title">At Last: National Chains Open in New Orleans' Lower 9th Ward</h3>
-                    <p class="article-excerpt">AP coverage of CVS Pharmacy's return to the Lower 9th Ward, more than a decade after Hurricane Katrina. Supported the new store launch during my time at Matter Communications.</p>
-                    <div class="article-link">Read article &rarr;</div>
-                </a>
-                <a href="https://www.youtube.com/watch?v=2ihOXaU0I8o" class="article-card reveal" target="_blank" rel="noopener">
-                    <div class="article-source">The Ellen Show</div>
-                    <h3 class="article-title">Ellen &amp; First Lady Michelle Obama Go to CVS</h3>
-                    <p class="article-excerpt">Secured and managed this segment for CVS Pharmacy during my time at Matter Communications. The segment features Ellen DeGeneres taking First Lady Michelle Obama shopping at CVS.</p>
-                    <div class="article-link">Watch video &rarr;</div>
-                </a>
-            </div>
-        </div>
-    </section>
+    <article class="story">
+      <h3>A category nobody knew how to buy</h3>
+      <p class="kicker">PE-backed cybersecurity company, global</p>
+      <dl class="beats">
+        <dt>The problem</dt>
+        <dd>The company was moving out of a category buyers knew into a newer one. Nobody had a shared way to judge where they stood in it. Sales kept falling back on features.</dd>
+        <dt>What I saw</dt>
+        <dd>Buyers weren't short on product information. They had no way to measure their own readiness, so every conversation started from zero.</dd>
+        <dt>What I did</dt>
+        <dd>I conceived and wrote a maturity model as a buyer self-assessment. It covers culture, technology, compliance and outcomes across five levels. I briefed an industry analyst for outside validation and owned the narrative in our analyst submissions.</dd>
+        <dt>What happened</dt>
+        <dd>Sales had a way to talk about readiness instead of features. The company was named a Leader in its core category by a major analyst firm two years running.</dd>
+      </dl>
+    </article>
 
-    <section class="contact" id="contact">
-        <div class="contact-inner">
-            <p class="section-label reveal">About</p>
-            <p class="contact-text reveal">Boston-based marketing leader, 15+ years across agencies, in-house, and consulting. I've built and led marketing functions that span pipeline strategy, brand narrative, and executive positioning for companies like Netflix, CVS Pharmacy, Verizon, Nestl&eacute;, Mimecast, and Berkshire Grey.</p>
-            <p class="contact-text reveal">I'm exploring marketing leadership opportunities with organizations ready to make marketing a boardroom-level function.</p>
-            <h2 class="contact-headline reveal"><em>Let's talk.</em></h2>
-            <div class="contact-links reveal">
-                <a href="mailto:LMKidston@gmail.com" class="contact-link">
-                    <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
-                    LMKidston@gmail.com
-                </a>
-                <a href="https://www.linkedin.com/in/lilianmkidston" class="contact-link" target="_blank" rel="noopener">
-                    <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
-                    LinkedIn
-                </a>
-            </div>
-        </div>
-    </section>
+    <article class="story">
+      <h3>Three good teams that never compared notes</h3>
+      <p class="kicker">Same company, the system behind the story</p>
+      <dl class="beats">
+        <dt>The problem</dt>
+        <dd>Campaigns, competitive intelligence and customer marketing were each doing solid work in parallel. The information existed. The integration didn't. Competitive intelligence was tracking 20 competitors and mostly answering one-off sales requests.</dd>
+        <dt>What I did</dt>
+        <dd>I narrowed competitive intelligence to the top five competitors and started quarterly win, loss and churn reporting. I hired writers into the team so its output served sales directly. I built customer marketing as a function from zero. And I started a weekly pipeline sufficiency call between marketing and sales leadership, which didn't exist before.</dd>
+        <dt>What happened</dt>
+        <dd>The weekly call surfaced a compliance campaign that produced $1.47M in pipeline and $2M in revenue in a single month. Customer marketing generated $6.7M in pipeline and $2.5M in ARR in its first year. Customers who engaged with it retained at 95.41%, with churn risk 7.45 points lower than the rest of the base.</dd>
+      </dl>
+    </article>
 
-    <footer>
-        <p>&copy; 2026 Lilian Kidston</p>
-    </footer>
+    <article class="story">
+      <h3>A narrative still being retold</h3>
+      <p class="kicker">Netflix</p>
+      <dl class="beats">
+        <dt>What I did</dt>
+        <dd>I built the strategic narrative framework for Netflix's global operations through interviews with the CEO and executive team.</dd>
+        <dt>What happened</dt>
+        <dd>The framework is still in use. Netflix also brings me back to write its leadership case studies.</dd>
+      </dl>
+    </article>
+  </div>
+</section>
 
-    <script>
-        window.addEventListener('scroll', () => {
-            document.getElementById('nav').classList.toggle('scrolled', window.scrollY > 20);
-        });
-        const observer = new IntersectionObserver((entries) => {
-            entries.forEach((entry, index) => {
-                if (entry.isIntersecting) {
-                    setTimeout(() => { entry.target.classList.add('visible'); }, index * 60);
-                    observer.unobserve(entry.target);
-                }
-            });
-        }, { threshold: 0.1 });
-        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
-        document.querySelectorAll(".nav-links a").forEach(link => {
-            link.addEventListener("click", () => {
-                document.querySelector(".nav-links").classList.remove("open");
-            });
-        });
-    </script>
+<section id="background">
+  <div class="wrap">
+    <p class="eyebrow">Background</p>
+    <h2>I've owned both sides.</h2>
+    <p class="lede narrow">I started in agency PR, writing the story for Fortune 500 CEOs. Then I went in-house and owned the pipeline number. Most marketing leaders come up one way or the other. I've been accountable for both.</p>
+    <ul class="creds">
+      <li>Built a CEO and corporate narrative practice at Weber Shandwick that generated $5M+ in its first 13 months.</li>
+      <li>Led communications at Berkshire Grey, an AI robotics company, through its NASDAQ IPO.</li>
+      <li>Ran marketing strategy and planning at a global cybersecurity company, with $256M+ in influenced pipeline and marketing integration for three acquisitions.</li>
+      <li>Headed product marketing at a Series B AI company.</li>
+    </ul>
+  </div>
+</section>
+
+<section id="contact" class="band contact">
+  <div class="wrap">
+    <p class="eyebrow">Let's talk</p>
+    <h2>Tell me where the story is stuck.</h2>
+    <p class="lede narrow soft">If you want a second opinion on your story or your deck before committing to anything, I'm glad to get on a call.</p>
+    <p style="margin-top:40px"><a class="mail" href="mailto:letstalk@liliankidston.com">letstalk@liliankidston.com</a></p>
+    <p class="alt soft">Hiring a full-time marketing leader? <a href="/experience">See my experience and resume.</a></p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>&copy; 2026 Lilian Kidston. Boston.</span>
+    <span><a href="https://www.linkedin.com/in/lilianmkidston">LinkedIn</a></span>
+  </div>
+</footer>
+
 </body>
 </html>
