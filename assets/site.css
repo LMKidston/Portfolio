@@ -84,9 +84,9 @@ p + p { margin-top: 1.1em; }
 .soft { color: var(--ink-soft); }
 
 /* Hero */
-.hero { position: relative; overflow: hidden; }
-.hero > .wrap { position: relative; z-index: 1; }
-.flow { position: absolute; left: 0; top: 0; width: 100%; height: 100%; z-index: 0; pointer-events: none; overflow: hidden; }
+.flow-bg { position: fixed; inset: 0; z-index: 0; pointer-events: none; overflow: hidden; }
+.flow { position: absolute; left: 50%; top: 50%; width: 170vmax; height: 110vmax; transform: translate(-50%, -50%) rotate(30deg); }
+header, section, footer { position: relative; z-index: 1; }
 .flow path { fill: none; stroke: var(--mocha-deep); stroke-width: 1.1; vector-effect: non-scaling-stroke; }
 .flow g { will-change: transform; }
 .flow-a { animation: flow-drift 60s linear infinite; }
