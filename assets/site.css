@@ -84,6 +84,16 @@ p + p { margin-top: 1.1em; }
 .soft { color: var(--ink-soft); }
 
 /* Hero */
+.hero { position: relative; overflow: hidden; }
+.hero > .wrap { position: relative; z-index: 1; }
+.flow { position: absolute; left: 0; top: 0; width: 100%; height: 100%; z-index: 0; pointer-events: none; overflow: hidden; }
+.flow path { fill: none; stroke: var(--mocha-deep); stroke-width: 1.1; vector-effect: non-scaling-stroke; }
+.flow g { will-change: transform; }
+.flow-a { animation: flow-drift 60s linear infinite; }
+.flow-b { animation: flow-drift 95s linear infinite reverse; }
+@keyframes flow-drift { from { transform: translateX(0); } to { transform: translateX(-800px); } }
+@media (prefers-reduced-motion: reduce) { .flow g { animation: none; } }
+
 .hero .wrap { display: flex; flex-direction: column; }
 .hero .main { display: flex; flex-direction: column; padding: 72px 0 56px; max-width: 980px; }
 .mobile-only { display: none; }
