@@ -127,7 +127,7 @@ section.stats { padding: 56px 0 0; }
 section.band:not(.contact) { padding: 64px 0; }
 .band .split { display: grid; grid-template-columns: 360px 1fr; gap: 64px; align-items: start; }
 .band .split h2 { font-size: 34px; margin: 0; }
-.band .split .copy { padding-top: 25px; color: var(--band-text); font-size: 18px; max-width: 600px; }
+.band .split .copy { padding-top: 6px; color: var(--band-text); font-size: 18px; max-width: 600px; }
 .band .text-link { border-color: var(--white); }
 .band .text-link:hover { color: var(--white); border-color: var(--band-text); }
 
