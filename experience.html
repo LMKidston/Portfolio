@@ -143,5 +143,23 @@
   </div>
 </footer>
 
+<script>
+(function () {
+  var bg = document.querySelector('.flow-bg');
+  if (!bg) return;
+  var ticking = false;
+  function update() {
+    var fold = window.innerHeight * 0.6;
+    var t = Math.min(Math.max(window.scrollY / fold, 0), 1);
+    bg.style.opacity = (1 - 0.65 * t).toFixed(3);
+    ticking = false;
+  }
+  window.addEventListener('scroll', function () {
+    if (!ticking) { ticking = true; requestAnimationFrame(update); }
+  }, { passive: true });
+  window.addEventListener('resize', update);
+  update();
+})();
+</script>
 </body>
 </html>
