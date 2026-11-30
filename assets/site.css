@@ -135,7 +135,7 @@ section.band:not(.contact) { padding: 64px 0; }
 .rows { list-style: none; border-top: 1px solid var(--rule); margin-top: 44px; }
 .rows li {
   display: grid;
-  grid-template-columns: 70px 280px 1fr;
+  grid-template-columns: 280px 1fr;
   gap: 24px;
   padding: 32px 0;
   border-bottom: 1px solid var(--rule);
@@ -147,14 +147,16 @@ section.band:not(.contact) { padding: 64px 0; }
 
 .note { margin-top: 28px; font-size: 17px; color: var(--ink-soft); max-width: 760px; }
 
-/* Proof stories */
-.story { padding: 56px 0; border-top: 1px solid var(--rule); }
-.story:first-of-type { margin-top: 16px; }
-.story h3 { font-size: 30px; line-height: 1.2; margin-bottom: 6px; }
-.story .kicker { font-size: 16px; color: var(--ink-soft); margin-bottom: 32px; }
-.story .beats { display: grid; grid-template-columns: 190px 1fr; row-gap: 20px; column-gap: 24px; }
-.story .beats dt { font-size: 15px; font-weight: 600; color: var(--mocha-deep); padding-top: 3px; }
-.story .beats dd { font-size: 18px; }
+/* Case studies */
+.case { display: grid; grid-template-columns: 290px 1fr; gap: 48px; background: #FFFFFF; padding: 48px 52px; margin-top: 28px; }
+.case:first-of-type { margin-top: 12px; }
+.case-cat { font-size: 14px; font-weight: 600; color: var(--mocha-deep); margin-bottom: 12px; }
+.case h3 { font-size: 26px; line-height: 1.2; margin-bottom: 10px; }
+.case .kicker { font-size: 16px; color: var(--ink-soft); margin-bottom: 20px; }
+.tags { list-style: none; display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: 14px; color: var(--ink-soft); }
+.case .beats { display: grid; grid-template-columns: 120px 1fr; row-gap: 18px; column-gap: 24px; }
+.case .beats dt { font-size: 14px; font-weight: 600; color: var(--mocha-deep); padding-top: 3px; }
+.case .beats dd { font-size: 17px; }
 
 /* Credentials */
 .creds { list-style: none; margin-top: 36px; border-top: 1px solid var(--rule); }
@@ -215,7 +217,8 @@ footer a:hover { color: var(--mocha-deep); }
   .proof-names { font-size: 18px; gap: 22px; }
   .band .split .copy { padding-top: 0; }
   .rows li, .rows.compact li { grid-template-columns: 1fr; gap: 6px; padding: 26px 0; }
-  .story .beats { grid-template-columns: 1fr; row-gap: 4px; }
-  .story .beats dd { margin-bottom: 14px; }
+  .case { grid-template-columns: 1fr; gap: 28px; padding: 32px 24px; }
+  .case .beats { grid-template-columns: 1fr; row-gap: 4px; }
+  .case .beats dd { margin-bottom: 14px; }
   .timeline > li, .press li { grid-template-columns: 1fr; gap: 6px; }
 }
