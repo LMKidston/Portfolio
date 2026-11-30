@@ -93,7 +93,7 @@ header, section, footer { position: relative; z-index: 1; }
 @media (prefers-reduced-motion: reduce) { .flow g { animation: none; } }
 
 .hero .wrap { display: flex; flex-direction: column; }
-.hero .main { display: flex; flex-direction: column; padding: 72px 0 56px; max-width: 980px; }
+.hero .main { display: flex; flex-direction: column; padding: 80px 0 72px; max-width: 980px; }
 .mobile-only { display: none; }
 .hero .audience { font-size: 17px; font-weight: 600; color: var(--ink-soft); margin-bottom: 26px; }
 .hero h1 {
@@ -110,7 +110,7 @@ header, section, footer { position: relative; z-index: 1; }
 .proof-names { font-family: var(--serif); font-size: 21px; font-weight: 500; display: flex; gap: 40px; flex-wrap: wrap; row-gap: 6px; }
 
 /* Track record */
-section.stats { padding: 40px 0 0; }
+section.stats { padding: 56px 0 0; }
 .record { display: grid; grid-template-columns: 250px 1fr; column-gap: 56px; }
 .record-lede { font-size: 17px; line-height: 1.5; color: var(--ink-soft); max-width: 250px; }
 .stat-row { list-style: none; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); align-self: end; }
@@ -118,7 +118,7 @@ section.stats { padding: 40px 0 0; }
 .stat-row li:first-child { padding-left: 0; border-left: 0; }
 .stat { display: block; font-size: clamp(36px, 3.6vw, 50px); font-weight: 600; letter-spacing: -0.03em; line-height: 1; margin-bottom: 10px; }
 .stat-label { display: block; font-size: 15px; line-height: 1.4; color: var(--ink-soft); }
-.record .proof { grid-column: 1 / -1; margin-top: 56px; padding: 22px 0 30px; border-top: 1px solid var(--rule); display: flex; gap: 36px; align-items: baseline; flex-wrap: wrap; }
+.record .proof { grid-column: 1 / -1; margin-top: 64px; padding: 24px 0 80px; border-top: 1px solid var(--rule); display: flex; gap: 36px; align-items: baseline; flex-wrap: wrap; }
 
 /* Dark band */
 .band { background: var(--ink); color: var(--white); }
@@ -212,7 +212,7 @@ footer a:hover { color: var(--mocha-deep); }
   .record { grid-template-columns: 1fr; row-gap: 32px; }
   .stat-row { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 28px; }
   .stat-row li:nth-child(3) { padding-left: 0; border-left: 0; }
-  .record .proof { margin-top: 32px; }
+  .record .proof { margin-top: 40px; padding-bottom: 56px; }
   section.band:not(.contact) { padding: 52px 0; }
   .proof-names { font-size: 18px; gap: 22px; }
   .band .split .copy { padding-top: 0; }
