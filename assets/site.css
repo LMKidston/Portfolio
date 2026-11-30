@@ -151,7 +151,7 @@ section.band:not(.contact) { padding: 64px 0; }
 .case { display: grid; grid-template-columns: 290px 1fr; gap: 48px; background: #FFFFFF; padding: 48px 52px; margin-top: 28px; }
 .case:first-of-type { margin-top: 12px; }
 .case-cat { font-size: 14px; font-weight: 600; color: var(--mocha-deep); margin-bottom: 12px; }
-.case h3 { font-size: 26px; line-height: 1.2; margin-bottom: 10px; }
+.case h3 { font-size: 26px; line-height: 1.2; margin-bottom: 18px; }
 .case .kicker { font-size: 16px; color: var(--ink-soft); margin-bottom: 20px; }
 .tags { list-style: none; display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: 14px; color: var(--ink-soft); }
 .case .beats { display: grid; grid-template-columns: 120px 1fr; row-gap: 18px; column-gap: 24px; }
