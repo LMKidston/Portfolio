@@ -158,6 +158,11 @@ section.band:not(.contact) { padding: 64px 0; }
 .case .beats dt { font-size: 14px; font-weight: 600; color: var(--mocha-deep); padding-top: 3px; }
 .case .beats dd { font-size: 17px; }
 
+/* Background with photo */
+.bio { display: grid; grid-template-columns: 1fr 340px; gap: 72px; align-items: start; }
+.bio-photo { margin: 0; padding-top: 8px; }
+.bio-photo img { display: block; width: 100%; height: auto; }
+
 /* Credentials */
 .creds { list-style: none; margin-top: 36px; border-top: 1px solid var(--rule); }
 .creds li { padding: 18px 0; border-bottom: 1px solid var(--rule); font-size: 18px; }
@@ -209,6 +214,8 @@ footer a:hover { color: var(--mocha-deep); }
   .nav .byline { display: none; }
   .mobile-only { display: block; }
   .band .split { grid-template-columns: 1fr; gap: 8px; }
+  .bio { grid-template-columns: 1fr; gap: 32px; }
+  .bio-photo { order: -1; max-width: 240px; }
   .record { grid-template-columns: 1fr; row-gap: 32px; }
   .stat-row { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 28px; }
   .stat-row li:nth-child(3) { padding-left: 0; border-left: 0; }
